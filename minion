@@ -1,0 +1,8 @@
+file_client: local
+file_roots:
+  base:
+    - /home/rgm/projects/salt-repo
+    - /home/rgm/projects/salt-repo/formulas
+pillar_roots:
+  base:
+    - /home/rgm/projects/salt-repo/pillar

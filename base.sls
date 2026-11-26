@@ -1,3 +1,5 @@
+include:
+  - timezone
 base_packages:
   pkg.installed:
      - pkgs:
@@ -8,3 +10,4 @@ base_packages:
        - wget
        - curl
        - tmux
+
